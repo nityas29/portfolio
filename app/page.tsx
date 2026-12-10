@@ -200,6 +200,24 @@ export default function Home() {
 
           <div className="relative z-10 grid md:grid-cols-2 gap-8 md:gap-10 items-stretch">
             <ProjectCard
+              title="ECOSTACK"
+              date="MAY 2026"
+              description="Turning inconsistent, manual sustainability reporting into an auditable, scalable system."
+              tags={[
+                { label: "USER RESEARCH", color: "#0098d4" },
+                { label: "SCOPING+PRIORITIZATION", color: "#ff1e00" },
+                { label: "WORKFLOW MAPPING", color: "#eb369b" },
+                { label: "DATA MODELING(DFD)", color: "#d69500" },
+              ]}
+              href="/projects/ecostack"
+              media={{
+                src: "/assets/ecostack-preview-v2.png",
+                alt: "EcoStack sustainability reports dashboard",
+              }}
+              video="/assets/ecostack-demo.mp4"
+            />
+
+            <ProjectCard
               title="PAGE FRIENDS"
               date="MAY 2026"
               description="Increasing children's motivation to read and quality of engagement with literature."
@@ -216,24 +234,6 @@ export default function Home() {
               }}
               mediaAlign="bottom"
               video="/assets/page-friends-demo.mp4"
-            />
-
-            <ProjectCard
-              title="ECOSTACK"
-              date="MAY 2026"
-              description="Turning inconsistent, manual sustainability reporting into an auditable, scalable system."
-              tags={[
-                { label: "USER RESEARCH", color: "#0098d4" },
-                { label: "SCOPING+PRIORITIZATION", color: "#ff1e00" },
-                { label: "WORKFLOW MAPPING", color: "#eb369b" },
-                { label: "DATA MODELING(DFD)", color: "#d69500" },
-              ]}
-              href="/projects/ecostack"
-              media={{
-                src: "/assets/ecostack-preview-v2.png",
-                alt: "EcoStack sustainability reports dashboard",
-              }}
-              video="/assets/ecostack-demo.mp4"
             />
 
             <div className="md:col-span-2">
